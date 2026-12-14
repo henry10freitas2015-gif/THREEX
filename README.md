@@ -1,80 +1,24 @@
-THREEX 🚀
+# THREEX
 
-A 3D Development Skill Powered by Three.js
+Biblioteca de exemplos e ferramentas para desenvolvimento 3D no navegador com Three.js.
 
-THREEX is a specialized skill for creating interactive 3D experiences using JavaScript and Three.js.
+## Início rápido
+1. Instale Node.js ou use Python.
+2. No diretório `THREEX`, execute `npx serve .` ou `python -m http.server 8000`.
+3. Abra `http://localhost:8000/examples/basic-scene/`.
 
-🎯 Purpose
+Os exemplos importam Three.js por CDN usando import maps. É necessária conexão com a internet na primeira carga.
 
-Help developers build, organize, and optimize 3D projects for the web.
+## Exemplos
+- `basic-scene`: cena inicial, câmera, luz e cubo.
+- `objects-3d`: conjunto de geometrias.
+- `materials`: materiais padrão e propriedades.
+- `animations`: animação com relógio e `setAnimationLoop`.
+- `environments`: chão, céu e iluminação de ambiente.
+- `characters`: personagem procedural simples com hierarquia de partes.
 
-✨ Features
+## Módulos
+Os módulos em `scripts/` são utilitários independentes. Consulte `references/` e os PDFs em `docs/`.
 
-- 3D scene creation
-- Geometries and objects
-- Materials and textures
-- Lighting and shadows
-- Cameras and rendering
-- 3D animations
-- Skeletons and characters
-- Model loading
-- Scene optimization
-- Reusable JavaScript scripts
-
-📁 Project Structure
-
-THREEX/
-├── SKILL.md
-├── README.md
-├── assets/
-├── docs/
-├── examples/
-├── references/
-└── scripts/
-
-📚 Documentation
-
-The "docs/" directory contains PDF guides covering:
-
-- Animations
-- Skeletons
-- Geometries
-- Lighting
-- Materials
-- 3D Models
-- Optimization
-- Three.js Manual
-
-🧪 Examples
-
-Explore practical examples in the "examples/" directory.
-
-Each example contains HTML and JavaScript files.
-
-⚙️ Requirements
-
-- Modern browser with WebGL 2 support.
-- Node.js or Python for a local HTTP server.
-- Internet connection to load Three.js from the configured CDN.
-
-🚀 Getting Started
-
-Run a local server inside the THREEX directory:
-
-python -m http.server 8000
-
-Open:
-
-http://localhost:8000/examples/basic-scene/
-
-📦 Package
-
-Download "THREEX-completo.zip" from this repository to access the complete skill package.
-
-📄 License
-
-See the repository license information before redistributing or modifying this project.
-
----
-
-THREEX — Building 3D experiences with JavaScript.
+## Observação
+Os arquivos PDF são guias de consulta. Os exemplos usam recursos gerados em código e não dependem de modelos externos.

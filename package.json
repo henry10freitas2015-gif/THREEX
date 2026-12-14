@@ -1,0 +1,11 @@
+{
+  "name": "threex-3d-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Exemplos e módulos 3D com Three.js",
+  "scripts": {
+    "serve": "npx serve .",
+    "serve:python": "python -m http.server 8000"
+  }
+}
